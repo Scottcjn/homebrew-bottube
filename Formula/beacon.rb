@@ -4,7 +4,7 @@ class Beacon < Formula
   desc "Beacon - agent-to-agent pings with RTC payments (BoTTube, Moltbook, RustChain, UDP)"
   homepage "https://bottube.ai/skills/beacon"
   url "https://files.pythonhosted.org/packages/source/b/beacon-skill/beacon_skill-0.1.1.tar.gz"
-  sha256 "5e65528ea80bb08f46fc562eba984a1a98fcbc788422e35c3769e5921cd56dcb
+  sha256 "5e65528ea80bb08f46fc562eba984a1a98fcbc788422e35c3769e5921cd56dcb"
   license "MIT"
 
   depends_on "python@3"
