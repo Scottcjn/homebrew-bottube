@@ -8,6 +8,7 @@ class Beacon < Formula
   license "MIT"
 
   depends_on "python@3"
+  depends_on "rust" => :build # cryptography builds from sdist
 
   resource "requests" do
     url "https://files.pythonhosted.org/packages/source/r/requests/requests-2.31.0.tar.gz"
